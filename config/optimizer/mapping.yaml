@@ -1,0 +1,9 @@
+# Maps pipeline config keys → f110.ini sections and keys
+# Used to override the INI file before passing to the optimizer
+
+vehicle:
+  mass_kg: "GENERAL_OPTIONS.veh_params.mass"
+  width_m: "GENERAL_OPTIONS.veh_params.width"
+  v_max_mps: "GENERAL_OPTIONS.veh_params.v_max"
+  friction_mu: "OPTIMIZATION_OPTIONS.optim_opts_mintime.mue"
+  safety_margin_m: "OPTIMIZATION_OPTIONS.optim_opts_mintime.width_opt"

@@ -1,0 +1,19 @@
+# Project defaults for track generation pipeline
+# All probabilistic parameters use distparser syntax (function-call strings)
+
+# Deterministic settings
+seed: null                    # null = random; integer = deterministic
+min_drivable_width_m: 1.5     # minimum track width (m)
+
+# Probabilistic parameters (as strings)
+track_length_m: "uniform(60, 90)"                # total centerline length (m)
+wall_thickness_m: "norm(loc=0.25, scale=0.025)"  # air duct wall thickness (m)
+
+# Optimizer settings (mapped to f110.ini)
+friction_mu: "norm(loc=0.9, scale=0.05)"         # tire-road friction coefficient
+safety_margin_m: "uniform(0.8, 1.0)"             # extra clearance for optimizer
+v_max_mps: 15.0                                  # max vehicle speed (deterministic)
+
+# Export options
+export_occupancy_grid: true
+export_usd: false

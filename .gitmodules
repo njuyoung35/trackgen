@@ -1,0 +1,3 @@
+[submodule "vendor/raceline-optimization"]
+	path = vendor/raceline-optimization
+	url = https://github.com/CL2-UWaterloo/Raceline-Optimization.git
