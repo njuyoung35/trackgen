@@ -1,18 +1,20 @@
 [project]
 name = "trackgen"
-version = "0.1.0"
+version = "0.0.1"
 description = "Roboracer track generation and racing line optimization pipeline"
 authors = [{ name = "Juyoung Choi", email = "njuyoung35@gmail.com" }]
 license = { text = "MIT" }
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "distparser>=0.2.0",
+    "distparser>=0.3.2",
     "pydantic>=2.0.0",
     "streamlit>=1.28.0",
     "pyyaml>=6.0",
     "scipy>=1.10.0",          # required by distparser for distributions
     "numpy>=1.24.0",
+    "shapely>=2.0",
+    "matplotlib>=3.11.0",
 ]
 
 [project.optional-dependencies]
@@ -24,6 +26,9 @@ dev = [
 [build-system]
 requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
 
 [tool.ruff]
 line-length = 88
